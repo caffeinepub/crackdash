@@ -1,0 +1,149 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-hero-section-with-the-title-drive-detect-fix-smarter-road-monitoring-powered-by-the-community-and-include-two-prominent-cta-buttons-for-user-engagement",
+      "featureTitle": "Create a hero section with the title 'Drive. Detect. Fix. Smarter road monitoring powered by the community.' and include two prominent CTA buttons for user engagement",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-how-it-works-section-displaying-six-steps-with-illustrative-icons-dashcam-detection-gps-tracking-data-transmission-validation-clustering-map-display-and-community-reporting-each-step-should-have-an-icon-heading-and-short-explanatory-text-presented-in-card-style-blocks",
+      "featureTitle": "Create a 'How It Works' section displaying six steps with illustrative icons: Dashcam Detection, GPS Tracking, Data Transmission, Validation Clustering, Map Display, and Community Reporting. Each step should have an icon, heading, and short explanatory text presented in card-style blocks",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HowItWorks.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-integrate-google-maps-api-to-display-an-interactive-map-showing-live-road-health-conditions-with-color-coded-markers-green-for-safe-roads-blue-for-moderate-issues-and-red-for-severe-potholes-use-crackdash-terminology-for-all-map-labels-and-ui-elements",
+      "featureTitle": "Integrate Google Maps API to display an interactive map showing live road health conditions with color-coded markers: green for safe roads, blue for moderate issues, and red for severe potholes. Use CrackDash terminology for all map labels and UI elements",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/InteractiveMap.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-report-issue-page-with-a-geo-tagged-form-that-allows-users-to-submit-pothole-reports-with-optional-photo-upload-form-must-capture-location-data-and-support-image-attachments",
+      "featureTitle": "Create a 'Report Issue' page with a geo-tagged form that allows users to submit pothole reports with optional photo upload. Form must capture location data and support image attachments",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useGeolocation.ts"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-community-dashboard-page-displaying-a-social-credit-points-leaderboard-showing-top-contributors-and-a-feed-of-recent-pothole-reports-submitted-by-the-community",
+      "featureTitle": "Create a 'Community Dashboard' page displaying a Social Credit Points leaderboard showing top contributors and a feed of recent pothole reports submitted by the community",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/LeaderboardCard.tsx",
+        "frontend/src/components/ReportCard.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-footer-section-containing-links-to-about-contact-and-privacy-pages-ensure-footer-is-consistent-across-all-pages-and-follows-crackdash-branding",
+      "featureTitle": "Implement a footer section containing links to About, Contact, and Privacy pages. Ensure footer is consistent across all pages and follows CrackDash branding",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-crackdash-branding-consistently-throughout-the-entire-platform-ensuring-all-references-use-crackdash-instead-of-road-health-map-and-implement-a-modern-clean-design-with-blue-green-color-accents-card-based-layouts-and-a-mobile-first-responsive-approach",
+      "featureTitle": "Apply CrackDash branding consistently throughout the entire platform, ensuring all references use 'CrackDash' instead of 'Road Health Map', and implement a modern, clean design with blue/green color accents, card-based layouts, and a mobile-first responsive approach",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

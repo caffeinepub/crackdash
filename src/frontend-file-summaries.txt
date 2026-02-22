@@ -1,0 +1,21 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, importing Outlet from the router package, defining all routes (home, report issue, community dashboard, about, contact, privacy) and wrapping the app with ThemeProvider and layout components (Header, Footer, Toaster).",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with CrackDash branding, desktop and mobile menus, navigation links to all pages, and Internet Identity login/logout functionality.",
+  "frontend/src/components/Footer.tsx": "Footer component with three-column layout displaying CrackDash info, quick links (About, Contact, Privacy), community links, and attribution to caffeine.ai with UTM tracking.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component displaying the tagline \"Drive. Detect. Fix. Smarter road monitoring powered by the community\" with two prominent CTA buttons, using a scroll handler to navigate to the map section on the home page.",
+  "frontend/src/components/HowItWorks.tsx": "Section displaying six illustrated steps (Dashcam Detection, GPS Tracking, Data Transmission, Validation Clustering, Map Display, Community Reporting) in a responsive card grid layout with icons and descriptions.",
+  "frontend/src/components/InteractiveMap.tsx": "Google Maps integration component that fetches pothole reports from the backend and displays them as color-coded markers (green/blue/red) based on severity, with info windows showing report details.",
+  "frontend/src/components/LeaderboardCard.tsx": "Reusable card component for displaying individual leaderboard entries with rank badges, trophy icons for top 3, principal IDs, and Social Credit Points.",
+  "frontend/src/components/ReportCard.tsx": "Reusable card component for displaying pothole report details including severity badge, location, timestamp, reporter principal, and optional photo thumbnail using ExternalBlob.getDirectURL().",
+  "frontend/src/pages/HomePage.tsx": "Home page component composing HeroSection, HowItWorks, and InteractiveMap sections in sequence.",
+  "frontend/src/pages/ReportIssuePage.tsx": "Report submission page with form for location (with geolocation capture), severity selection, and optional photo upload using ExternalBlob with upload progress tracking.",
+  "frontend/src/pages/CommunityDashboardPage.tsx": "Community dashboard with tabbed interface showing Social Credit Points leaderboard and recent reports feed, both fetched from backend and displayed in card grids.",
+  "frontend/src/pages/AboutPage.tsx": "About page describing CrackDash's mission, features (community-driven, decentralized, real-time), and call-to-action for joining the movement.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with cards for email support, community forum, and open source information.",
+  "frontend/src/pages/PrivacyPage.tsx": "Privacy policy page with sections covering data collection, usage, security, user rights, and contact information.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend operations including useGetReports, useGetLeaderboard, and useReportIssue mutation with automatic cache invalidation.",
+  "frontend/src/hooks/useGeolocation.ts": "Custom hook for accessing browser geolocation API with error handling, permission management, and toast notifications.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining CrackDash brand colors (blue and green accents) for both light and dark modes, plus utility classes for severity indicators.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with CrackDash brand colors (blue, green, safe, moderate, severe) as custom color tokens integrated with the OKLCH color system.",
+  "frontend/index.html": "HTML entry point with updated title \"CrackDash - Drive. Detect. Fix.\" and meta description for SEO."
+}

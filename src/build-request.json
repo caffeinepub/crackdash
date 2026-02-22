@@ -1,0 +1,192 @@
+{
+  "kind": "build_request",
+  "title": "Build CrackDash pothole detection platform with mapping and community features",
+  "projectName": "CrackDash",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a hero section with the title 'Drive. Detect. Fix. Smarter road monitoring powered by the community.' and include two prominent CTA buttons for user engagement",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Change the main title from \"Community-Powered Dashcam Pothole Detection System\" to \"Drive. Detect. Fix. Smarter road monitoring powered by the community.\"",
+          "Include a hero section with mission statement and CTA buttons"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the exact tagline 'Drive. Detect. Fix. Smarter road monitoring powered by the community.'",
+        "Two CTA buttons are visible and styled prominently",
+        "Section is responsive on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a 'How It Works' section displaying six steps with illustrative icons: Dashcam Detection, GPS Tracking, Data Transmission, Validation Clustering, Map Display, and Community Reporting. Each step should have an icon, heading, and short explanatory text presented in card-style blocks",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Add a \"How It Works\" section with six steps explained using icons and short text",
+          "Add illustrative images/icons for each heading in the \"How It Works\" section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Six cards are displayed for the six steps in order",
+        "Each card contains an icon, heading, and descriptive text",
+        "Cards use a clean, modern card layout with blue/green accents",
+        "Section is responsive and adapts to mobile viewports"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Integrate Google Maps API to display an interactive map showing live road health conditions with color-coded markers: green for safe roads, blue for moderate issues, and red for severe potholes. Use CrackDash terminology for all map labels and UI elements",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Integrate Google Maps API to show live, color-coded road health conditions (green = safe, blue = moderate, red = severe)",
+          "Keep the Google Maps integration but update labels to match CrackDash terminology"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Google Maps is embedded and functional on the main page",
+        "Road conditions are displayed with color-coded markers (green, blue, red)",
+        "Map labels and UI use CrackDash branding consistently",
+        "Map is responsive and works on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a 'Report Issue' page with a geo-tagged form that allows users to submit pothole reports with optional photo upload. Form must capture location data and support image attachments",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a \"Report Issue\" page with geo-tagged form and optional photo upload"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Report Issue page contains a form with geo-tagging capability",
+        "Form includes optional photo upload field",
+        "Location data is captured with each submission",
+        "Form follows CrackDash design with blue/green accents",
+        "Photo uploads are stored and associated with reports"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a 'Community Dashboard' page displaying a Social Credit Points leaderboard showing top contributors and a feed of recent pothole reports submitted by the community",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Add a \"Community Dashboard\" showing Social Credit Points leaderboard and recent reports"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Community Dashboard page displays a leaderboard with user rankings by Social Credit Points",
+        "Dashboard shows a list of recent reports with relevant details",
+        "Page uses card layouts and follows CrackDash design system",
+        "Dashboard is responsive on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement a footer section containing links to About, Contact, and Privacy pages. Ensure footer is consistent across all pages and follows CrackDash branding",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Include footer with About, Contact, and Privacy links"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer contains three links: About, Contact, and Privacy",
+        "Footer appears on all pages",
+        "Footer styling matches CrackDash design with blue/green accents",
+        "Footer is responsive on all screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply CrackDash branding consistently throughout the entire platform, ensuring all references use 'CrackDash' instead of 'Road Health Map', and implement a modern, clean design with blue/green color accents, card-based layouts, and a mobile-first responsive approach",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Replace \"Road Health Map\" with \"CrackDash\"",
+          "Ensure the new CrackDash branding is consistent across all pages",
+          "Design with clean, modern UI, blue/green accents, card layouts, and responsive mobile-first approach"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All instances of 'Road Health Map' are replaced with 'CrackDash'",
+        "Color scheme uses blue and green accents throughout",
+        "UI components use card-based layouts where appropriate",
+        "Design is mobile-first and fully responsive",
+        "Visual style is clean and modern across all pages"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement backend data models and API endpoints to store and retrieve pothole reports with location data, severity levels, photos, timestamps, and user Social Credit Points tracking",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores pothole reports with geo-coordinates, severity, and optional photos",
+        "API endpoints support creating new reports",
+        "API endpoints return reports for map display with color-coded severity",
+        "User Social Credit Points are tracked and retrievable",
+        "Leaderboard data can be fetched for the Community Dashboard"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use Google Maps API for mapping functionality",
+    "Color-code road conditions exactly as: green = safe, blue = moderate, red = severe",
+    "Platform name must be 'CrackDash' throughout",
+    "Main tagline must be 'Drive. Detect. Fix. Smarter road monitoring powered by the community.'",
+    "Design must use blue and green color accents",
+    "Must follow mobile-first responsive design approach"
+  ],
+  "nonGoals": [
+    "Real-time dashcam video processing",
+    "Actual AI-based pothole detection from camera feeds",
+    "Integration with government road maintenance systems",
+    "User authentication beyond Internet Identity",
+    "Real-time notifications or push alerts",
+    "SMS or email notification systems"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dashcam Detection icon showing a car dashboard camera in modern flat style with blue/green accent (dashcam-icon.dim_128x128.png)",
+      "GPS Tracking icon showing a location pin or GPS satellite in modern flat style with blue/green accent (gps-icon.dim_128x128.png)",
+      "Data Transmission icon showing wireless signal or cloud upload in modern flat style with blue/green accent (transmission-icon.dim_128x128.png)",
+      "Validation Clustering icon showing grouped checkmarks or connected nodes in modern flat style with blue/green accent (validation-icon.dim_128x128.png)",
+      "Map Display icon showing a map with markers in modern flat style with blue/green accent (map-icon.dim_128x128.png)",
+      "Community Reporting icon showing people or community symbols in modern flat style with blue/green accent (community-icon.dim_128x128.png)",
+      "Hero section background image showing a road view from driver perspective with subtle pothole detection overlay, modern clean style (hero-background.dim_1920x600.png)"
+    ],
+    "edits": []
+  }
+}

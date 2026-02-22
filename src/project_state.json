@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "CrackDash - A community-powered dashcam pothole detection platform with real-time road health mapping, geo-tagged reporting, and gamified community engagement",
+  "architectural_notes": [
+    "Google Maps API integration required for live road health visualization",
+    "Geo-tagging system needed for pothole report submissions",
+    "Photo upload functionality for user-submitted reports",
+    "Color-coded map overlay system (green/blue/red severity levels)",
+    "Gamification system with Social Credit Points and leaderboard",
+    "Card-based UI layout pattern throughout the application"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Dashcam Detection icon showing a car dashboard camera in modern flat style with blue/green accent (dashcam-icon.dim_128x128.png)\n- GPS Tracking icon showing a location pin or GPS satellite in modern flat style with blue/green accent (gps-icon.dim_128x128.png)\n- Data Transmission icon showing wireless signal or cloud upload in modern flat style with blue/green accent (transmission-icon.dim_128x128.png)\n- Validation Clustering icon showing grouped checkmarks or connected nodes in modern flat style with blue/green accent (validation-icon.dim_128x128.png)\n- Map Display icon showing a map with markers in modern flat style with blue/green accent (map-icon.dim_128x128.png)\n- Community Reporting icon showing people or community symbols in modern flat style with blue/green accent (community-icon.dim_128x128.png)\n- Hero section background image showing a road view from driver perspective with subtle pothole detection overlay, modern clean style (hero-background.dim_1920x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-the-title-drive-detect-fix-smarter-road-monitoring-powered-by-the-community-and-include-two-prominent-cta-buttons-for-user-engagement",
+      "title": "Create a hero section with the title 'Drive. Detect. Fix. Smarter road monitoring powered by the community.' and include two prominent CTA buttons for user engagement",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-how-it-works-section-displaying-six-steps-with-illustrative-icons-dashcam-detection-gps-tracking-data-transmission-validation-clustering-map-display-and-community-reporting-each-step-should-have-an-icon-heading-and-short-explanatory-text-presented-in-card-style-blocks",
+      "title": "Create a 'How It Works' section displaying six steps with illustrative icons: Dashcam Detection, GPS Tracking, Data Transmission, Validation Clustering, Map Display, and Community Reporting. Each step should have an icon, heading, and short explanatory text presented in card-style blocks",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-google-maps-api-to-display-an-interactive-map-showing-live-road-health-conditions-with-color-coded-markers-green-for-safe-roads-blue-for-moderate-issues-and-red-for-severe-potholes-use-crackdash-terminology-for-all-map-labels-and-ui-elements",
+      "title": "Integrate Google Maps API to display an interactive map showing live road health conditions with color-coded markers: green for safe roads, blue for moderate issues, and red for severe potholes. Use CrackDash terminology for all map labels and UI elements",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-report-issue-page-with-a-geo-tagged-form-that-allows-users-to-submit-pothole-reports-with-optional-photo-upload-form-must-capture-location-data-and-support-image-attachments",
+      "title": "Create a 'Report Issue' page with a geo-tagged form that allows users to submit pothole reports with optional photo upload. Form must capture location data and support image attachments",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-community-dashboard-page-displaying-a-social-credit-points-leaderboard-showing-top-contributors-and-a-feed-of-recent-pothole-reports-submitted-by-the-community",
+      "title": "Create a 'Community Dashboard' page displaying a Social Credit Points leaderboard showing top contributors and a feed of recent pothole reports submitted by the community",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-footer-section-containing-links-to-about-contact-and-privacy-pages-ensure-footer-is-consistent-across-all-pages-and-follows-crackdash-branding",
+      "title": "Implement a footer section containing links to About, Contact, and Privacy pages. Ensure footer is consistent across all pages and follows CrackDash branding",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-crackdash-branding-consistently-throughout-the-entire-platform-ensuring-all-references-use-crackdash-instead-of-road-health-map-and-implement-a-modern-clean-design-with-blue-green-color-accents-card-based-layouts-and-a-mobile-first-responsive-approach",
+      "title": "Apply CrackDash branding consistently throughout the entire platform, ensuring all references use 'CrackDash' instead of 'Road Health Map', and implement a modern, clean design with blue/green color accents, card-based layouts, and a mobile-first responsive approach",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with mission statement and CTA buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "How It Works section with six illustrated steps (Dashcam Detection, GPS Tracking, Data Transmission, Validation Clustering, Map Display, Community Reporting)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Google Maps API integration with color-coded road health (green=safe, blue=moderate, red=severe)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Report Issue page with geo-tagged form and optional photo upload",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Community Dashboard with Social Credit Points leaderboard and recent reports",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Responsive mobile-first design with blue/green accents and card layouts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Footer with About, Contact, and Privacy links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Implement backend data models and API endpoints to store and retrieve pothole reports with location data, severity levels, photos, timestamps, and user Social Credit Points tracking",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "CrackDash",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

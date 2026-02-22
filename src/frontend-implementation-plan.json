@@ -1,0 +1,217 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "CrackDash Frontend Implementation Plan",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create hero section with CrackDash tagline and two prominent CTA buttons",
+      "acceptanceCriteria": [
+        "Hero section displays the exact tagline 'Drive. Detect. Fix. Smarter road monitoring powered by the community.'",
+        "Two CTA buttons are visible and styled prominently",
+        "Section is responsive on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with the title 'Drive. Detect. Fix. Smarter road monitoring powered by the community.' Include two prominent CTA buttons for navigation to the map and report pages. Use the generated hero background image at frontend/public/assets/generated/hero-background.dim_1920x600.png as the background. Style with blue/green accents and ensure mobile responsiveness."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the HeroSection component into the main page layout. Position it prominently at the top of the main route. Ensure proper integration with the routing structure and responsive design."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create 'How It Works' section with six steps displayed as cards with icons",
+      "acceptanceCriteria": [
+        "Six cards are displayed for the six steps in order",
+        "Each card contains an icon, heading, and descriptive text",
+        "Cards use a clean, modern card layout with blue/green accents",
+        "Section is responsive and adapts to mobile viewports"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HowItWorks.tsx",
+          "operation": "create",
+          "description": "Create a How It Works section component displaying six steps in card format: Dashcam Detection (using frontend/public/assets/generated/dashcam-icon.dim_128x128.png), GPS Tracking (using frontend/public/assets/generated/gps-icon.dim_128x128.png), Data Transmission (using frontend/public/assets/generated/transmission-icon.dim_128x128.png), Validation Clustering (using frontend/public/assets/generated/validation-icon.dim_128x128.png), Map Display (using frontend/public/assets/generated/map-icon.dim_128x128.png), and Community Reporting (using frontend/public/assets/generated/community-icon.dim_128x128.png). Each card should display the icon, a heading, and explanatory text. Use card-based layouts with blue/green accents and ensure mobile responsiveness."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the HowItWorks component into the main page layout, positioned below the hero section. Ensure seamless integration with the overall page flow."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Integrate Google Maps with color-coded road health markers using CrackDash branding",
+      "acceptanceCriteria": [
+        "Google Maps is embedded and functional on the main page",
+        "Road conditions are displayed with color-coded markers (green, blue, red)",
+        "Map labels and UI use CrackDash branding consistently",
+        "Map is responsive and works on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/InteractiveMap.tsx",
+          "operation": "create",
+          "description": "Create an interactive map component using Google Maps API. Fetch pothole reports from the backend using the getReports() method and display them as color-coded markers based on severity: green for safe roads (Severity.green), blue for moderate issues (Severity.blue), and red for severe potholes (Severity.red). Parse location coordinates from the report location field. Use CrackDash terminology for all map labels and tooltips. Implement responsive design for mobile and desktop viewports."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the InteractiveMap component into the main page layout, positioned after the How It Works section. Ensure proper spacing and integration with other page sections."
+        },
+        {
+          "path": "frontend/src/utils/googleMaps.ts",
+          "operation": "create",
+          "description": "Create utility functions for Google Maps API initialization and marker creation. Include helper functions to convert severity levels to marker colors and to parse location strings into coordinates."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create 'Report Issue' page with geo-tagged form and photo upload capability",
+      "acceptanceCriteria": [
+        "Report Issue page contains a form with geo-tagging capability",
+        "Form includes optional photo upload field",
+        "Location data is captured with each submission",
+        "Form follows CrackDash design with blue/green accents",
+        "Photo uploads are stored and associated with reports"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ReportIssue.tsx",
+          "operation": "create",
+          "description": "Create a Report Issue page with a form for submitting pothole reports. Include fields for location (with geolocation capture), severity selection (green/blue/red dropdown), and optional photo upload. Use the blob-storage component to handle photo uploads: leverage ExternalBlob.fromBytes() to create blob references and withUploadProgress() to show upload progress. Verify the component's usage instructions before implementing. Submit reports to the backend using the reportIssue() method with location string, severity enum, and ExternalBlob or null for photo. Style with blue/green accents and ensure mobile responsiveness."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route registration for the Report Issue page at /report-issue. Update navigation to include a link to this page from the hero CTA buttons and any navigation menu."
+        },
+        {
+          "path": "frontend/src/hooks/useGeolocation.ts",
+          "operation": "create",
+          "description": "Create a custom hook to access browser geolocation API and format coordinates as a location string for form submission. Handle permission errors and provide fallback for manual location entry."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create 'Community Dashboard' page with leaderboard and recent reports feed",
+      "acceptanceCriteria": [
+        "Community Dashboard page displays a leaderboard with user rankings by Social Credit Points",
+        "Dashboard shows a list of recent reports with relevant details",
+        "Page uses card layouts and follows CrackDash design system",
+        "Dashboard is responsive on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CommunityDashboard.tsx",
+          "operation": "create",
+          "description": "Create a Community Dashboard page displaying two main sections: a Social Credit Points leaderboard and a recent reports feed. Fetch leaderboard data using the getLeaderBoard() backend method which returns an array of Principal and points tuples. Fetch recent reports using getReports() backend method. Display both sections using card-based layouts with blue/green accents. Format timestamps, severity colors, and user principals. Include photo thumbnails for reports with images using ExternalBlob.getDirectURL() for streaming. Verify the component's usage instructions before implementing. Ensure mobile responsiveness."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route registration for the Community Dashboard page at /community. Update navigation to include a link to this page from the main navigation menu and hero CTA buttons."
+        },
+        {
+          "path": "frontend/src/components/LeaderboardCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable leaderboard card component to display user rankings with Principal IDs and Social Credit Points. Style with rank badges and blue/green accents."
+        },
+        {
+          "path": "frontend/src/components/ReportCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable report card component to display pothole report details including location, severity badge, timestamp, and optional photo thumbnail. Use color-coded severity indicators (green/blue/red). For photos, use ExternalBlob.getDirectURL() to display thumbnails. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement footer with About, Contact, and Privacy links across all pages",
+      "acceptanceCriteria": [
+        "Footer contains three links: About, Contact, and Privacy",
+        "Footer appears on all pages",
+        "Footer styling matches CrackDash design with blue/green accents",
+        "Footer is responsive on all screen sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create a footer component containing navigation links to About, Contact, and Privacy pages. Style with CrackDash branding using blue/green accents. Ensure responsive design for mobile and desktop. Include CrackDash branding and any copyright information."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Footer component into the main layout so it appears on all pages. Position it at the bottom of the page content."
+        },
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create an About page with information about CrackDash's mission and features. Use card layouts and blue/green accents consistent with the design system."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create a Contact page with contact information or a contact form. Style with CrackDash design system."
+        },
+        {
+          "path": "frontend/src/pages/Privacy.tsx",
+          "operation": "create",
+          "description": "Create a Privacy page with privacy policy information. Style consistently with CrackDash design."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route registrations for About (/about), Contact (/contact), and Privacy (/privacy) pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Apply CrackDash branding and modern design system throughout the platform",
+      "acceptanceCriteria": [
+        "All instances of 'Road Health Map' are replaced with 'CrackDash'",
+        "Color scheme uses blue and green accents throughout",
+        "UI components use card-based layouts where appropriate",
+        "Design is mobile-first and fully responsive",
+        "Visual style is clean and modern across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to implement CrackDash design system with blue and green color accents as CSS custom properties. Define card styles, typography, spacing, and responsive breakpoints. Ensure mobile-first approach with clean, modern aesthetics."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind configuration with CrackDash brand colors (blue and green accents), custom card component utilities, and responsive design tokens. Configure theme to support the modern, clean design system."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update page title to 'CrackDash - Drive. Detect. Fix.' and ensure meta tags reflect CrackDash branding. Add favicon if needed."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create a header component with CrackDash logo/branding and navigation menu linking to main pages (Home, Report Issue, Community, About, Contact, Privacy). Style with blue/green accents and ensure responsive mobile menu. Use consistent branding throughout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Header component into the main layout so it appears on all pages. Ensure proper z-index and positioning for fixed or sticky navigation if applicable."
+        }
+      ]
+    }
+  ]
+}
